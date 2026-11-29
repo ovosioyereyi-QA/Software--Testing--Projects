@@ -36,10 +36,10 @@ High
 6. Click Add to cart.
 
 ## Expected Result
-Products with zero stock should be clearly marked as Out of Stock. Customers should not be able to add them to the cart or proceed with purchasing them.
+Products with zero stock should be clearly marked as Out of Stock. Customers should not be able to add them to the cart.
 
 ## Actual Result
-Products with zero stock remain displayed as available for purchase, allowing customers to attempt to purchase unavailable products.
+Products with zero stock remain displayed as available, and customers can add them to the cart.
 
 ## Impact
 Customers may attempt to purchase unavailable products, leading to failed orders and a poor user experience.
