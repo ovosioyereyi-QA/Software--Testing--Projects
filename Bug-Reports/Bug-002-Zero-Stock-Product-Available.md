@@ -33,7 +33,7 @@ High
 3. Locate a product with a stock quantity of 0.
 4. Click on the product or view its details.
 5. Check whether the product is displayed as available.
-6. Attempt to add the product to the cart.
+6. Click Add to cart.
 
 ## Expected Result
 Products with zero stock should be clearly marked as Out of Stock. Customers should not be able to add them to the cart or proceed with purchasing them.
