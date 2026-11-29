@@ -61,6 +61,27 @@
 - Login is not attempted.
 - User remains on the login page.
 
+## TC004 - Verify login fails with an unregistered email address
+
+**Preconditions**
+- User is on the login page.
+- The email address is not registered.
+
+**Test Data**
+- Email: unknownuser@example.com
+- Password: Password123
+
+**Test Steps**
+- Open the login page.
+- Enter an unregistered email address.
+- Enter a password.
+- Click the Login button.
+
+**Expected Result**
+- Login is unsuccessful.
+- An appropriate error message is displayed.
+- User remains unauthenticated.
+
 ## TC005 - Verify validation when email field is empty
 
 **Preconditions**
@@ -70,16 +91,16 @@
 - Email: Empty
 - Password: Password123
 
-  **Test Steps**
-  - Leave the email field empty.
-  - Enter a valid password.
-  - Click the Login button.
+## Test Steps**
+- Leave the email field empty.
+- Enter a valid password.
+- Click the Login button.
 
-    **Expected Result**
-    - An email-required validation message is displayed.
-    - Login is not attempted.
+**Expected Result**
+- An email-required validation message is displayed.
+- Login is not attempted.
 
-      ## TC006 - Verify validation when password field is empty
+## TC006 - Verify validation when password field is empty
 
 **Preconditions**
 - User is on the login page.
@@ -97,7 +118,7 @@
 - A password-required validation message is displayed.
 - Login is not attempted.
 
-  ## TC007 - Verify validation for an invalid email format
+ ## TC007 - Verify validation for an invalid email format
 
 **Preconditions**
 - User is on the login page.
