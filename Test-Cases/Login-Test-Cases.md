@@ -64,4 +64,4 @@
 ## TC005 - Verify validation when email field is empty
 
 Preconditions
-User is on the login page.
+- User is on the login page.
