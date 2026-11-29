@@ -4,10 +4,9 @@
 BUG-001
 
 ## Title
-Customers can add closed products to the cart, proceed to checkout, and successfully complete payment.
-
+Closed Products Can Be Added to Cart and Successfully Purchased.
 ## Module
-Shopping Cart / Checkout
+Product Management / Shopping Cart / Checkout.
 
 ## Severity
 High
@@ -16,12 +15,14 @@ High
 High
 
 ## Environment
-- Web Application
-- Google Chrome
-- Windows 11
+- Application: E-commerce Web Application
+- Testing Environments: Development and Staging
+- Browser: Google Chrome
+- Operating System: Windows 11
+- Application Version: Not available
 
 ## Preconditions
-- Product status is "Closed."
+- Clarify that a closed product exists and a customer account is available.
 - Customer is logged in or able to shop.
 
 ## Steps to Reproduce
@@ -37,6 +38,8 @@ The system should prevent customers from adding closed products to the cart or c
 ## Actual Result
 Customers can add closed products to the cart, proceed through checkout, and successfully complete payment.
 
+## Impact
+Customers may successfully pay for products that are marked as closed and unavailable. This could lead to customer dissatisfaction, refund requests, payment disputes, and loss of trust in the platform.
 ## Status
 Open
 
