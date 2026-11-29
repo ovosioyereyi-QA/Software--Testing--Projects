@@ -17,9 +17,9 @@
 4. Click the Login button.
 
 **Expected Result**
-- User is successfully logged in.
+- User is successfully authenticated.
 - User is redirected to the dashboard.
-- A welcome message or user profile is displayed.
+- User profile or account information is displayed.
 
 ---
 
@@ -42,7 +42,7 @@
 **Expected Result**
 - Login is unsuccessful.
 - An appropriate error message is displayed.
-- User remains on the login page.
+- User remains unauthenticated.
 
 ---
 
@@ -59,3 +59,9 @@
 **Expected Result**
 - Required field validation messages are displayed.
 - Login is not attempted.
+- User remains on the login page.
+
+## TC005 - Verify validation when email field is empty
+
+Preconditions
+User is on the login page.
